@@ -14,4 +14,4 @@ Manrope (body, buttons) loads from Google Fonts.
 ## Open placeholders
 - `[DOMENA]` – canonical URL (also make og:image / JSON-LD image absolute)
 - `[IČO]`, `[E-MAIL]` – footer
-- Hero photo was cleaned of sketch annotations by inpainting; replace `img/realizacia-zilina-*.webp` with the original, unannotated photo.
+- Mobile uses a portrait crop (`img/realizacia-zilina-mobil-*.webp`); a higher-resolution camera original would make it sharper.
